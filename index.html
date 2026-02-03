@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>فاتن كرومة - محفظة أعمال</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <div class="bento-grid">
+
+            <!-- Header / Profile Section -->
+            <div class="card header-card fade-in" style="animation-delay: 0.1s;">
+                <div class="profile-wrapper">
+                    <div class="profile-img-container">
+                        <!-- Placeholder photo. Replace 'fatenkrouma' with the actual file name or URL if available -->
+                        <img src="https://picsum.photos/seed/fatenkrouma/300/300.jpg" alt="فاتن كرومة" class="profile-img">
+                    </div>
+                    <div class="header-content">
+                        <h1>فاتن<br>كرومة</h1>
+                        <div class="typing-text">
+                            <span id="typewriter"></span><span class="cursor"></span>
+                        </div>
+                    </div>
+                </div>
+                <a href="mailto:fatenkrouma@gmail.com" class="action-btn">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                    تواصل معي
+                </a>
+            </div>
+
+            <!-- Skills & Languages Section -->
+            <div class="card skills-card fade-in" style="animation-delay: 0.2s;">
+                <div class="card-header">
+                    <div class="card-icon">🛠️</div>
+                    <h2>المهارات واللغات</h2>
+                </div>
+                <div class="skills-container">
+                    <div class="skill-tag">القانون الخاص</div>
+                    <div class="skill-tag">التحكيم الدولي (AIMAC)</div>
+                    <div class="skill-tag">الاستشارات القانونية</div>
+                    <div class="skill-tag">التربية المدنية</div>
+                    <div class="skill-tag">علم النفس</div>
+                    <div class="skill-tag">التفاوض</div>
+                    <div class="skill-tag" style="border-color: rgba(127, 90, 240, 0.3); color: var(--accent-primary);">العربية (اللغة الأم)</div>
+                    <div class="skill-tag" style="border-color: rgba(127, 90, 240, 0.3); color: var(--accent-primary);">الإنجليزية (جيد جداً)</div>
+                    <div class="skill-tag" style="border-color: rgba(127, 90, 240, 0.3); color: var(--accent-primary);">الفرنسية (جيد جداً)</div>
+                </div>
+            </div>
+
+            <!-- Contact Section -->
+            <div class="card contact-card fade-in" style="animation-delay: 0.3s;">
+                <div class="card-header">
+                    <div class="card-icon">📇</div>
+                    <h2>معلومات الاتصال</h2>
+                </div>
+                <div class="contact-list">
+                    <div class="contact-item" onclick="copyEmail()">
+                        <span class="contact-label">البريد الإلكتروني</span>
+                        <span class="contact-value" id="emailText">fatenkrouma@gmail.com</span>
+                        <span style="font-size: 0.7rem; color: #666; margin-top: 5px;">(انقر للنسخ)</span>
+                    </div>
+                    <div class="contact-item" onclick="location.href='tel:+21625999476'">
+                        <span class="contact-label">الهاتف</span>
+                        <span class="contact-value" dir="ltr">+216 25 999 476</span>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-label">العنوان</span>
+                        <span class="contact-value">Route Mahdia, Km 5</span>
+                        <span class="contact-label" style="margin-top:2px; font-size: 0.7rem;">صفاقس، تونس</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Education Section -->
+            <div class="card edu-card fade-in" style="animation-delay: 0.4s;">
+                <div class="card-header">
+                    <div class="card-icon">🎓</div>
+                    <h2>التعليم</h2>
+                </div>
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <span class="timeline-date">2014 - 2015</span>
+                        <div class="timeline-title">الماجستير في القانون الخاص</div>
+                        <div class="timeline-desc">السنة الأولى ماجستير، كلية الحقوق والعلوم السياسية بسوسة.</div>
+                    </div>
+                    <div class="timeline-item">
+                        <span class="timeline-date">2011 - 2014</span>
+                        <div class="timeline-title">الإجازة الأساسية في القانون الخاص</div>
+                        <div class="timeline-desc">كلية الحقوق والعلوم السياسية بسوسة.</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Experience Section -->
+            <div class="card exp-card fade-in" style="animation-delay: 0.5s;">
+                <div class="card-header">
+                    <div class="card-icon">⚖️</div>
+                    <h2>الخبرات</h2>
+                </div>
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-title">مستشارة قانونية</div>
+                        <div class="timeline-desc">تقديم استشارات قانونية دورية، تمثيل المؤسسة في النقاشات القانونية، وضمان الالتزام بالقوانين واللوائح.</div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-title">أستاذة قانون (تعليم خاص)</div>
+                        <div class="timeline-desc">شرح وتدريس المقررات القانونية، إجراء أبحاث علمية، والإشراف على مشاريع الطلاب.</div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-title">أستاذة تربية مدنية</div>
+                        <div class="timeline-desc">تدريس التربية المدنية في المعاهد الخاصة والمراكز الثقافية.</div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Toast Notification Element -->
+    <div id="toast" class="toast">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#2cb67d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+        <span>تم نسخ البريد الإلكتروني!</span>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
